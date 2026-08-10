@@ -7,3 +7,7 @@ def test_empty_string_returns_zero():
 
 def test_number_string():
     assert sumar("1") == 1
+
+
+def test_two_number_string():
+    assert sumar("1,2") == 3
