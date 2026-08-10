@@ -11,3 +11,7 @@ def test_number_string():
 
 def test_two_number_string():
     assert sumar("1,2") == 3
+
+
+def test_multiple_numbers_string():
+    assert sumar("1,2,3,4,5") == 15
