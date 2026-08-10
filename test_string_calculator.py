@@ -1,4 +1,4 @@
-from main import sumar
+from string_calculator import sumar
 
 
 def test_empty_string_returns_zero():
