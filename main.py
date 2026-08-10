@@ -1,2 +1,2 @@
-class StringCalculator:
-    pass
+def sumar(string: str) -> int:
+    return 0
